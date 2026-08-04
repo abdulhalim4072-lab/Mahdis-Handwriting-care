@@ -1,0 +1,8 @@
+{
+  "name": "Mahdi Handwriting Academy - মাহদী হ্যান্ডরাইটিং একাডেমি",
+  "description": "Official Web Portal and Educational ERP for Mahdi Handwriting Academy (মাহদী হ্যান্ডরাইটিং একাডেমি) featuring AI Handwriting Evaluation, Student Statistics, Transformation Live, Course Enrollments, Payments, and Certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

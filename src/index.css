@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.maateen.me/kalpurush/font.css');
+
+@theme {
+  --font-sans: 'Inter', 'Kalpurush', 'Hind Siliguri', 'Noto Sans Bengali', system-ui, sans-serif;
+  --font-inter: 'Inter', system-ui, sans-serif;
+  --font-hind: 'Hind Siliguri', 'Kalpurush', sans-serif;
+  --font-kalpurush: 'Kalpurush', 'Hind Siliguri', sans-serif;
+  --font-script: 'Alex Brush', 'Great Vibes', 'Dancing Script', 'Caveat', cursive;
+}
+
+/* Base Font Rules */
+:root {
+  font-family: 'Inter', 'Kalpurush', 'Hind Siliguri', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: 'Inter', 'Kalpurush', 'Hind Siliguri', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Bangla Headlines Font: Hind Siliguri */
+h1, h2, h3, h4, h5, h6,
+.font-bangla-headline,
+.font-hind,
+[data-font="hind"] {
+  font-family: 'Hind Siliguri', 'Inter', 'Kalpurush', 'Noto Sans Bengali', sans-serif;
+}
+
+/* Bangla Body / General Text Font: Kalpurush fallback for Bangla with Inter for Latin */
+p, span, li, button, input, textarea, select, a, td, th, label,
+.font-bangla-body,
+.font-kalpurush,
+[data-font="kalpurush"] {
+  font-family: 'Inter', 'Kalpurush', 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+}
+
+/* Explicit English Font Utility: Inter */
+.font-english,
+.font-inter,
+[data-font="inter"] {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Explicit Bangla Headline Utility */
+.font-bangla-headline {
+  font-family: 'Hind Siliguri', sans-serif;
+}
+
+/* Explicit Bangla Body Utility */
+.font-bangla-body {
+  font-family: 'Kalpurush', 'Hind Siliguri', sans-serif;
+}
+
+/* Premium Script / Handwriting Font Utility */
+.font-script,
+.font-handwriting {
+  font-family: 'Alex Brush', 'Great Vibes', 'Dancing Script', 'Caveat', cursive;
+}
